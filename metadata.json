@@ -1,0 +1,6 @@
+{
+  "name": "BharatPrep",
+  "description": "All-India exam preparation hub with bilingual UPSC, SSC, JEE, NEET, and State PSC mock tests, NCERT book library, and live quiz player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
